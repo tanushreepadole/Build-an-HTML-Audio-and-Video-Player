@@ -1,2 +1,24 @@
-# Build-an-HTML-Audio-and-Video-Player
-created my first video ,audio html website 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Audio and Video Lab</title>
+</head>
+<body>
+<h1>map</h1>
+<section>
+  <h2>methods</h2>
+  <video width="640" controls>
+   <source src="https://cdn.freecodecamp.org/curriculum/labs/what-is-the-map-method-and-how-does-it-work.mp4" type="video/mp4"/>
+  </video>
+  </section>
+<section>
+  <h2>maps explain</h2>
+  <audio controls loop src="https://cdn.freecodecamp.org/curriculum/js-music-player/we-are-going-to-make-it.mp3"></audio> 
+
+  
+
+</section>
+</body>
+</html>
